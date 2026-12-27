@@ -61,7 +61,7 @@ Personal projects, built on public data unless noted. Select a card to open the 
 
 ## Skills
 
-| | |
+| Area | Tools and methods |
 |---|---|
 | **SQL and databases** | `PostgreSQL` `Oracle` `Amazon Redshift` `Window functions` `Query tuning` |
 | **Python** | `pandas` `NumPy` `scikit-learn` |
