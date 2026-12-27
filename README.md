@@ -1,6 +1,6 @@
 # Hi, I'm Ishita Agrawal
 
-I'm a data analyst with 4+ years of experience in MIS reporting, SQL, dashboards and report automation. I work with operations and business teams on questions like why deliveries run late, which customers have gone quiet, and whether the numbers in a report can be trusted.
+I'm a data analyst with 4+ years of experience in MIS reporting, SQL, dashboards and report automation. I work with operations and business teams on questions like why deliveries run late, where invoicing gets held up, and whether the numbers in a report can be trusted.
 
 [LinkedIn](https://www.linkedin.com/in/agrawal-ishita)
 
